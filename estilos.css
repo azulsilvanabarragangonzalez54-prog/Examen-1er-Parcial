@@ -1,0 +1,56 @@
+body{
+margin:0;
+font-family:Helvetica;
+background:#ece0ff;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td{
+border:1px solid #fff3f3;
+padding:15px;
+vertical-align:top;
+}
+
+.header{
+background:rgb(255, 193, 244);
+color:white;
+font-size:100px;
+text-align:center;
+padding:30px;
+}
+
+.menu{
+background:#ffb6ef;
+color:white;
+width:150px;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px;
+margin:5px 0;
+background:#ff84bf;
+border-radius:5px;
+}
+
+.menu a:hover{
+background:#ff6b92;
+}
+
+.contenido{
+background:rgb(240, 207, 248);
+}
+
+.footer{
+background:#ff74c8;
+color:white;
+text-align:center;
+font-size:14px;
+padding:20px;
+}
